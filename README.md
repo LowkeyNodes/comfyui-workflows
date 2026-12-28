@@ -1,6 +1,6 @@
 # Lowkey Nodes: Free ComfyUI Workflows
 
-Clean, left-to-right ComfyUI workflows built to be readable without two million custom nodes or wire spaghetti. Every workflow includes model download links and folder paths right inside the graph.
+Clean, organized ComfyUI workflows built to be readable without two million custom nodes or wire spaghetti. Every workflow includes model download links and folder paths right inside the graph.
 
 - **Patreon (Guides, Pro Packs & Early Access):** https://www.patreon.com/cw/LowkeyNodes
 - **Discord (Support & Requests):** https://discord.gg/2UvTuv9hTx
